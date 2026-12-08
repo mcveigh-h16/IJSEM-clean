@@ -368,7 +368,7 @@ for filtered_url in filtered_urls:
         counter += 1
         description = element.text
         # print(description)
-        if "Description of" in description:
+        if any(phrase in description.casefold() for phrase in ("description of", "description for")):
             strains = []
             # print('found', description)
             # snumber = 's' + str(counter - 4) + '/p[3]'
@@ -412,11 +412,11 @@ for filtered_url in filtered_urls:
     for element in driver.find_elements(By.CLASS_NAME, "tl-lowest-section"):  # finds section headers
         description1 = element.text
         outer_html = element.get_attribute("outerHTML")
-        if "Description of" in description1:
+        if any(phrase in description1.casefold() for phrase in ("description of", "description for")):
             # print(outer_html)
             spans = soup.find_all('span', attrs={'class': 'tl-lowest-section'})
             for span in spans:
-                if "Description of" in span.text:
+                if any(phrase in span.text.casefold() for phrase in ("description of", "description for")):
                     # print (span.text)
                     outer_div_id = span.find_parent('div').get('id')
                     # print(f"Outer div ID: {outer_div_id}, Text: {span.text}")

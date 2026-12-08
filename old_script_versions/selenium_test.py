@@ -61,7 +61,7 @@ def scrape_with_selenium(url, counter):
         counter += 1
         section = element.text
         #print(section)
-        if "Description of" in section: 
+        if any(phrase in section.casefold() for phrase in ("description of", "description for")):
             #print('found', section)  
             #snumber = 's' + str(counter - 4) + '/p[3]'
             snumber = 's' + str(counter - 4)
@@ -78,7 +78,7 @@ def scrape_with_selenium(url, counter):
     #     counter += 1
     #     description = element.text
     #     print(description)
-    #     if "Description of" in description: 
+    #     if any(phrase in description.casefold() for phrase in ("description of", "description for")):
     #         print('found', description)  
     #         #snumber = 's' + str(counter - 4) + '/p[3]'
     #         snumber = 's' + str(counter - 4)
@@ -148,7 +148,7 @@ for url in urls:
         counter += 1
         description = element.text
         print(description)
-        if "Description of" in description: 
+        if any(phrase in description.casefold() for phrase in ("description of", "description for")):
             print('found', description)  
             #snumber = 's' + str(counter - 4) + '/p[3]'
             snumber = 's' + str(counter - 4)

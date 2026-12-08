@@ -317,7 +317,7 @@ def main() -> int:
         for element in article_root.select("div.tl-main-part.title"):
             counter += 1
             description = element.get_text(" ", strip=True)
-            if "Description of" not in description:
+            if not any(phrase in description.casefold() for phrase in ("description of", "description for")):
                 continue
 
             found_main_description = True
@@ -337,7 +337,7 @@ def main() -> int:
         if not found_main_description:
             for element in article_root.select("span.tl-lowest-section"):
                 description1 = element.get_text(" ", strip=True)
-                if "Description of" not in description1:
+                if not any(phrase in description1.casefold() for phrase in ("description of", "description for")):
                     continue
 
                 parent_div = element.find_parent("div")
