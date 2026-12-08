@@ -154,6 +154,10 @@ def filter_insdc_accessions(values):
         s = s.rstrip(".,);")
         s = re.sub(r"\.[0-9]+$", "", s)
 
+        # Use the WGS master accession for project versions with no contig ID.
+        if re.fullmatch(r"(?:[A-Z]{4}[0-9]{2}0{6}|[A-Z]{6}[0-9]{2}0{7})", s, re.I):
+            s = re.sub(r"[0-9]", "0", s.upper())
+
         if s.upper().startswith(_NON_INSDC_PREFIXES):
             continue
 
@@ -309,7 +313,7 @@ def main() -> int:
         for element in article_root.select("div.tl-main-part.title"):
             counter += 1
             description = element.get_text(" ", strip=True)
-            if "Description of" not in description:
+            if not any(phrase in description.casefold() for phrase in ("description of", "description for")):
                 continue
 
             found_main_description = True
@@ -329,7 +333,7 @@ def main() -> int:
         if not found_main_description:
             for element in article_root.select(".tl-lowest-section"):
                 description1 = element.get_text(" ", strip=True)
-                if "Description of" not in description1:
+                if not any(phrase in description1.casefold() for phrase in ("description of", "description for")):
                     continue
 
                 parent_div = element.find_parent("div")
