@@ -1,0 +1,67 @@
+<changelist name="Changes" date="1771511174001" recycled="false">
+  <option name="PATH" value="$PROJECT_DIR$/.idea/shelf/Changes/shelved.patch" />
+  <option name="DESCRIPTION" value="Changes" />
+  <binary>
+    <option name="BEFORE_PATH" value="output/model-best/ner/cfg" />
+  </binary>
+  <binary>
+    <option name="BEFORE_PATH" value="output/model-best/tok2vec/cfg" />
+  </binary>
+  <binary>
+    <option name="BEFORE_PATH" value="output/model-last/ner/cfg" />
+  </binary>
+  <binary>
+    <option name="BEFORE_PATH" value="output/model-last/tok2vec/cfg" />
+  </binary>
+  <binary>
+    <option name="BEFORE_PATH" value="dev.spacy" />
+  </binary>
+  <binary>
+    <option name="BEFORE_PATH" value="output/model-best/vocab/key2row" />
+  </binary>
+  <binary>
+    <option name="BEFORE_PATH" value="output/model-last/vocab/key2row" />
+  </binary>
+  <binary>
+    <option name="BEFORE_PATH" value="output/model-best/vocab/lookups.bin" />
+  </binary>
+  <binary>
+    <option name="BEFORE_PATH" value="output/model-last/vocab/lookups.bin" />
+  </binary>
+  <binary>
+    <option name="BEFORE_PATH" value="output/model-best/ner/model" />
+  </binary>
+  <binary>
+    <option name="BEFORE_PATH" value="output/model-best/tok2vec/model" />
+  </binary>
+  <binary>
+    <option name="BEFORE_PATH" value="output/model-last/ner/model" />
+  </binary>
+  <binary>
+    <option name="BEFORE_PATH" value="output/model-last/tok2vec/model" />
+  </binary>
+  <binary>
+    <option name="BEFORE_PATH" value="output/model-best/ner/moves" />
+  </binary>
+  <binary>
+    <option name="BEFORE_PATH" value="output/model-last/ner/moves" />
+  </binary>
+  <binary>
+    <option name="BEFORE_PATH" value="output/model-best/tokenizer" />
+  </binary>
+  <binary>
+    <option name="BEFORE_PATH" value="output/model-last/tokenizer" />
+  </binary>
+  <binary>
+    <option name="BEFORE_PATH" value="train.spacy" />
+  </binary>
+  <binary>
+    <option name="BEFORE_PATH" value="train_data.spacy" />
+  </binary>
+  <binary>
+    <option name="BEFORE_PATH" value="train_old.spacy" />
+  </binary>
+  <binary>
+    <option name="BEFORE_PATH" value="output/model-best/vocab/vectors" />
+  </binary>
+</changelist>
